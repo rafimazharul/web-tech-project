@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBlog - Modern Web Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <header>
+        <nav>
+            <div class="logo">TechBlog</div>
+            <div class="nav-links">
+                <a href="#home" onclick="showSection('home')">Home</a>
+                <a href="#blog" onclick="showSection('blog')">Blog</a>
+                <a href="#services" onclick="showSection('services')">Services</a>
+                <a href="#contact" onclick="showSection('contact')">Contact</a>
+                <a href="#dashboard" onclick="showSection('dashboard')">Dashboard</a>
+                <button class="theme-toggle" onclick="toggleTheme()">🌓 Theme</button>
+            </div>
+        </nav>
+    </header>
+
+    <div id="home" class="section-container">
+        <section class="hero">
+            <h1>Welcome to TechBlog</h1>
+            <p>Exploring the latest in web development, design, and technology</p>
+        </section>
+
+        <section>
+            <div class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Articles Published</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Happy Readers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Expert Authors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-wrapper" id="carouselWrapper">
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=500&fit=crop" alt="Coding">
+                        <div class="carousel-content">
+                            <h3>Master Modern Web Development</h3>
+                            <p>Learn cutting-edge technologies and best practices from industry experts</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&h=500&fit=crop" alt="Technology">
+                        <div class="carousel-content">
+                            <h3>Stay Updated with Latest Trends</h3>
+                            <p>Get insights on emerging technologies and industry innovations</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=1200&h=500&fit=crop" alt="Learning">
+                        <div class="carousel-content">
+                            <h3>Build Your Tech Career</h3>
+                            <p>Expert guidance to advance your skills and grow professionally</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-nav carousel-prev" onclick="moveCarousel(-1)">‹</button>
+                <button class="carousel-nav carousel-next" onclick="moveCarousel(1)">›</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+
+            <div class="features-section">
+                <h2>Why Choose TechBlog</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Quality Content</h3>
+                        <p>In-depth articles written by experienced developers and industry professionals</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Practical Guides</h3>
+                        <p>Step-by-step tutorials with real-world examples and code snippets</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Latest Updates</h3>
+                        <p>Stay informed about new frameworks, tools, and development trends</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Community Driven</h3>
+                        <p>Join thousands of developers sharing knowledge and experiences</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Career Growth</h3>
+                        <p>Resources and tips to advance your development career</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Free Access</h3>
+                        <p>All content available for free, no subscription required</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-content" id="testimonialContent">
+                    <div class="testimonial-text">"TechBlog has been an invaluable resource for my development journey. The tutorials are clear, practical, and always up-to-date with the latest technologies."</div>
+                    <div class="testimonial-author">Alex Johnson</div>
+                    <div class="testimonial-role">Senior Full Stack Developer</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="blog" class="section-container">
+        <section>
+            <h2>Latest Blog Posts</h2>
+            <div class="blog-grid" id="blogGrid"></div>
+        </section>
+    </div>
+
+    <div id="blog-detail" class="blog-detail">
+        <button class="back-btn" onclick="showSection('blog')">← Back to Blog</button>
+        <div id="detailContent"></div>
+    </div>
+
+    <div id="services" class="section-container hidden">
+        <section>
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Creating responsive and modern websites using latest technologies</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing beautiful and intuitive user interfaces</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Apps</h3>
+                    <p>Building cross-platform mobile applications</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Optimizing websites for speed and efficiency</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="contact" class="section-container hidden">
+        <section>
+            <h2>Contact Us</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea required placeholder="Your message here..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <div id="dashboard" class="section-container hidden">
+        <div class="dashboard-container">
+            <div id="loginSection">
+                <form class="login-form" onsubmit="handleLogin(event)">
+                    <h2>Admin Login</h2>
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="username" required placeholder="Enter username">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="password" required placeholder="Enter password">
+                    </div>
+                    <button type="submit" class="submit-btn">Login</button>
+                    <p style="margin-top: 1rem; text-align: center; opacity: 0.7; font-size: 0.9rem;">
+                        Demo: username: <strong>admin</strong> | password: <strong>admin123</strong>
+                    </p>
+                </form>
+            </div>
+
+            <div id="dashboardContent" class="hidden">
+                <div class="dashboard-header">
+                    <h2>Blog Dashboard</h2>
+                    <button class="logout-btn" onclick="handleLogout()">Logout</button>
+                </div>
+
+                <button class="add-post-btn" onclick="showAddForm()">+ Add New Post</button>
+
+                <div id="postForm" class="post-form hidden">
+                    <h3>Add/Edit Blog Post</h3>
+                    <input type="hidden" id="editPostId">
+                    <input type="text" id="postTitle" placeholder="Post Title" required>
+                    <input type="text" id="postAuthor" placeholder="Author Name" required>
+                    <input type="date" id="postDate" required>
+                    <textarea id="postExcerpt" placeholder="Short excerpt..." required></textarea>
+                    <textarea id="postContent" placeholder="Full content..." required></textarea>
+                    <input type="url" id="postImage" placeholder="Image URL" required>
+                    <div class="form-actions">
+                        <button class="save-btn" onclick="savePost()">Save Post</button>
+                        <button class="cancel-btn" onclick="cancelEdit()">Cancel</button>
+                    </div>
+                </div>
+
+                <div class="posts-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Author</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="postsTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About TechBlog</h3>
+                <p>Your go-to resource for modern web development tutorials, insights, and industry best practices.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="GitHub">💻</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#blog" onclick="showSection('blog')">Blog</a></li>
+                    <li><a href="#services" onclick="showSection('services')">Services</a></li>
+                    <li><a href="#contact" onclick="showSection('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">JavaScript</a></li>
+                    <li><a href="#">React</a></li>
+                    <li><a href="#">Node.js</a></li>
+                    <li><a href="#">CSS & Design</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get the latest updates and articles delivered to your inbox.</p>
+                <input type="email" placeholder="Your email" style="width: 100%; padding: 0.8rem; margin-top: 1rem; border-radius: 8px; border: 2px solid var(--border); background: var(--bg); color: var(--text);">
+                <button class="submit-btn" style="margin-top: 0.5rem; width: 100%;">Subscribe</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025. All rights reserved By Rafi💚</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

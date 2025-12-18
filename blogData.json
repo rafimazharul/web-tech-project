@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "title": "Getting Started with Modern JavaScript",
+        "author": "Sarah Johnson",
+        "date": "Dec 15, 2024",
+        "excerpt": "Learn the fundamentals of modern JavaScript including ES6+ features, async/await, and more...",
+        "content": "JavaScript has evolved significantly over the years. In this comprehensive guide, we'll explore modern JavaScript features that every developer should know. From arrow functions to destructuring, promises to async/await, we'll cover it all. These features make your code more readable, maintainable, and efficient. Understanding these concepts is crucial for anyone working with modern web development frameworks like React, Vue, or Angular.",
+        "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 2,
+        "title": "CSS Grid vs Flexbox: When to Use What",
+        "author": "Mike Chen",
+        "date": "Dec 12, 2024",
+        "excerpt": "Understanding the differences between CSS Grid and Flexbox to create better layouts...",
+        "content": "CSS Grid and Flexbox are powerful layout systems, but they serve different purposes. Flexbox excels at one-dimensional layouts - either rows or columns. It's perfect for navigation bars, card layouts, and centering elements. CSS Grid, on the other hand, is a two-dimensional system that handles both rows and columns simultaneously. Use Grid for complex page layouts and Flexbox for component-level layouts. Often, the best approach is using both together.",
+        "image": "https://images.unsplash.com/photo-1621839673705-6617adf9e890?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 3,
+        "title": "Building RESTful APIs with Node.js",
+        "author": "Emma Davis",
+        "date": "Dec 10, 2024",
+        "excerpt": "A complete guide to creating scalable and secure REST APIs using Node.js and Express...",
+        "content": "RESTful APIs are the backbone of modern web applications. In this tutorial, we'll build a complete API using Node.js and Express. We'll cover routing, middleware, authentication, error handling, and best practices. You'll learn how to structure your code, handle database operations, implement JWT authentication, and deploy your API to production. By the end, you'll have a solid foundation for building any API.",
+        "image": "https://plus.unsplash.com/premium_photo-1733306493254-52b143296396?q=80&w=1693&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 4,
+        "title": "React Hooks: A Deep Dive",
+        "author": "James Wilson",
+        "date": "Dec 8, 2024",
+        "excerpt": "Master React Hooks and write cleaner, more efficient functional components...",
+        "content": "React Hooks revolutionized how we write React components. useState and useEffect are just the beginning. In this deep dive, we'll explore useContext for global state, useReducer for complex state logic, useMemo and useCallback for optimization, and custom hooks for reusable logic. We'll also discuss common pitfalls and best practices. Understanding hooks is essential for modern React development.",
+        "image": "https://images.unsplash.com/photo-1687603921109-46401b201195?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 5,
+        "title": "Web Performance Optimization Techniques",
+        "author": "Lisa Anderson",
+        "date": "Dec 5, 2024",
+        "excerpt": "Speed up your website with these proven performance optimization strategies...",
+        "content": "Website performance directly impacts user experience and SEO rankings. Learn how to optimize images, leverage browser caching, minify assets, implement lazy loading, and use CDNs effectively. We'll cover Core Web Vitals, including LCP, FID, and CLS. Tools like Lighthouse and WebPageTest will help you measure improvements. Small optimizations can lead to significant speed gains.",
+        "image": "https://plus.unsplash.com/premium_photo-1661963212517-830bbb7d76fc?q=80&w=1086&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 6,
+        "title": "Understanding TypeScript for JavaScript Developers",
+        "author": "David Brown",
+        "date": "Dec 3, 2024",
+        "excerpt": "Why TypeScript is becoming the standard for large-scale JavaScript applications...",
+        "content": "TypeScript adds static typing to JavaScript, catching errors before runtime. It improves code quality, enhances IDE support with better autocomplete, and makes refactoring safer. We'll cover basic types, interfaces, generics, and advanced features. You'll see how TypeScript integrates with React, Node.js, and other frameworks. While there's a learning curve, the benefits for team collaboration and code maintainability are substantial.",
+        "image": "https://images.unsplash.com/photo-1699885960867-56d5f5262d38?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHlwZXNjcmlwdHxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    {
+        "id": 7,
+        "title": "Mastering Git and GitHub Workflows",
+        "author": "Alex Turner",
+        "date": "Dec 1, 2024",
+        "excerpt": "Learn professional Git workflows and collaboration techniques for team projects...",
+        "content": "Git is essential for modern development. Beyond basic commits and pushes, learn about branching strategies, pull requests, code reviews, and CI/CD integration. We'll cover Git Flow, GitHub Flow, and trunk-based development. Understanding these workflows helps teams collaborate effectively, maintain code quality, and deploy with confidence. Master merge conflicts, rebasing, and advanced Git commands.",
+        "image": "https://images.unsplash.com/photo-1654277041218-84424c78f0ae?q=80&w=1162&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 8,
+        "title": "Introduction to Docker for Web Developers",
+        "author": "Rachel Kim",
+        "date": "Nov 28, 2024",
+        "excerpt": "Containerize your applications and simplify deployment with Docker...",
+        "content": "Docker revolutionizes how we develop and deploy applications. Learn to create Docker images, manage containers, and use Docker Compose for multi-container applications. We'll cover best practices for creating efficient Dockerfiles, managing volumes, networking, and deploying to production. Docker ensures your application runs consistently across all environments, from development to production.",
+        "image": "https://images.unsplash.com/photo-1646627927863-19874c27316b?q=80&w=1528&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": 9,
+        "title": "Responsive Web Design Best Practices",
+        "author": "Tom Martinez",
+        "date": "Nov 25, 2024",
+        "excerpt": "Create beautiful websites that work perfectly on all devices and screen sizes...",
+        "content": "Responsive design is no longer optional. Learn mobile-first design principles, fluid grids, flexible images, and media queries. We'll explore modern CSS techniques like Container Queries, CSS Grid, and Flexbox for truly responsive layouts. Discover how to handle touch interactions, optimize for different network conditions, and ensure accessibility across all devices. Your sites will look great everywhere.",
+        "image": "https://images.unsplash.com/photo-1640158616235-731aa6b43d38?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+]
